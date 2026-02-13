@@ -1,0 +1,81 @@
+.dashboard-wrapper {
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* INFO */
+.dashboard-info {
+  text-align: center;
+}
+
+.dashboard-info p {
+  margin-top: 10px;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.info-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.info-box {
+  background: rgba(255,255,255,0.05);
+  padding: 18px;
+  border-radius: 14px;
+}
+
+/* EMOTION SELECT */
+.emotion-card {
+  text-align: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+.emotion-dropdown {
+  position: relative;
+  margin-top: 15px;
+}
+
+.emotion-selected {
+  padding: 14px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.emotion-menu {
+  position: absolute;
+  width: 100%;
+  background: #020617;
+  border-radius: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.emotion-item {
+  padding: 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.emotion-item:hover {
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+}
+
+.emotion-item small {
+  opacity: 0.7;
+}
+
+.start-btn {
+  margin-top: 20px;
+  width: 100%;
+}

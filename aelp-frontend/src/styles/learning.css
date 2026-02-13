@@ -1,0 +1,41 @@
+.learning-container h1 {
+  margin-bottom: 30px;
+}
+
+.learning-layout {
+  display: flex;
+  gap: 30px;
+}
+
+.category-panel {
+  width: 200px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.category-item {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.category-item:hover {
+  background: #eef2ff;
+}
+
+.active {
+  background: #6366f1;
+  color: white;
+}
+
+.content-panel {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+

@@ -1,0 +1,45 @@
+.result-wrapper {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.result-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding: 50px;
+  border-radius: 25px;
+  text-align: center;
+  width: 500px;
+}
+
+.score-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.result-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.result-actions button {
+  padding: 10px 25px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg,#8b5cf6,#6366f1);
+  color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,119 @@
+/* ===== GLOBAL PREMIUM DARK THEME ===== */
+
+html, body, #root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background:  #020617;
+  background-attachment: fixed;
+  color: #e5e7eb;
+}
+
+/* ===== PAGE WRAPPER ===== */
+.page-wrapper {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(18px);
+  border-radius: 24px;
+  padding: 45px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.55);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ===== BUTTON ===== */
+.primary-btn {
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+  border: none;
+  color: white;
+  padding: 14px 34px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all .25s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(139,92,246,.5);
+}
+
+/* ===== INPUTS ===== */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: #e5e7eb;
+  outline: none;
+  margin-top: 12px;
+}
+
+/* dropdown readable */
+select option {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* emotion preview */
+.emotion-preview {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(99,102,241,0.15);
+  font-size: 14px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  background: rgba(2,6,23,0.7);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar a {
+  color: #cbd5f5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+/* headings */
+h1, h2, h3 {
+  color: #c7d2fe;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #020617; }
+::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 10px; }

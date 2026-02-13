@@ -1,0 +1,47 @@
+/* wrapper */
+.bg-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #020617;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* moving grid (fixed to viewport) */
+.grid-bg {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200vw;
+  height: 200vh;
+
+  background-image:
+    linear-gradient(rgba(99,102,241,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99,102,241,0.08) 1px, transparent 1px);
+
+  background-size: 60px 60px;
+
+  animation: gridMove 40s linear infinite;
+}
+
+/* movement — only visual, no layout expansion */
+@keyframes gridMove {
+  from {
+    transform: translate3d(0,0,0);
+  }
+  to {
+    transform: translate3d(-300px,-300px,0);
+  }
+}
+
+/* mouse glow */
+.mouse-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(139,92,246,0.25), transparent 70%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: 0.08s;
+}

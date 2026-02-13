@@ -1,0 +1,48 @@
+/* ===== GLOBAL DARK THEME ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #1f2a44, #0b1320 70%);
+  color: #e6e9f0;
+}
+
+/* center wrapper for every page */
+.page-wrapper {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 26px;
+  padding: 40px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.55);
+}
+
+/* button */
+.primary-btn {
+  background: linear-gradient(135deg, #5f6dfb, #8b5cf6);
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(124, 92, 255, 0.5);
+}
+
+/* select input */
+select, input {
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
